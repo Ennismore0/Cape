@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "cape",
-  "version": "1.4-menace",
+  "version": "1.5-builder",
   "name": "Cape",
   "description": "A cosmetic mod to apply any cape in the game.",
   "authors": [
@@ -10,16 +10,13 @@
   "contributors": [
     "DashLev",
     "FluMc",
-    "Zzz734",
+    "Zzz734 (Developer - 26.3)",
     "xX_zytherx_Xx",
     "Wh1teou1",
-    "obsi_cpvp",
+    "obsi_cpvp (Tester)",
     "kingriley045_540",
     "StrikeOThunder",
     "Vynox13"
-  ],
-  "testers": [
-    "obsi_cpvp"
   ],
   "contact": {
     "sources": "https://github.com/Ennismore0/Cape",
